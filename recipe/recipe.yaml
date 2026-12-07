@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pytango
-  version: "10.3.2rc2"
+  version: "10.3.3rc1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 8b2ae7ba1314c88d798e823bbae91866d97d72b6277814ed03fd2b9a38c416e3
+  sha256: fa90881362aff8a5e3091e91a17e74c15ef257282da8434842a98d7123e1bb25
 
 build:
   number: 0
@@ -29,12 +29,12 @@ requirements:
     - if: unix
       then:
         - make
-        - pkg-config
+        - pkgconf
   host:
     - python
     - pip
     - cppzmq
-    - cpptango >=10.3.4,<10.4.0a0
+    - cpptango >=10.3.5,<10.4.0a0
     - pybind11 >=3.0.1
     - numpy
     - omniorb-libs
